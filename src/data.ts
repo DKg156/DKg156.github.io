@@ -13,6 +13,6 @@ export const projects = [
 export const skillGroups = [
   {title:'AI & Language Models',skills:['Generative AI','RAG','Agentic AI','LLM Fine-tuning','LoRA','Embeddings','Hybrid Retrieval','Reranking','Model Evaluation']},
   {title:'Frameworks & ML',skills:['Haystack','LangChain','PyTorch','TensorFlow','Hugging Face','Scikit-learn','NumPy','Pandas']},
-  {title:'Systems & Tools',skills:['FastAPI','ChromaDB','FAISS','Ollama','llama.cpp','CUDA','Docker','Azure','AWS','Git','REST APIs','MLOps']},
-  {title:'Languages',skills:['Python','Java','C++']}
+  {title:'Systems & Tools',skills:['FastAPI','ChromaDB','FAISS','Ollama','llama.cpp','CUDA','Docker','Kafka','SQL','Azure','AWS','Git','REST APIs','MLOps']},
+  {title:'Languages',skills:['Python','TypeScript','C#']}
 ];

@@ -23,8 +23,8 @@ const nodes:SkillNode[]=[
  {id:'CUDA',group:2,x:11,y:91,description:'Accelerate compute-intensive model operations on GPUs.'},
  {id:'FastAPI',group:2,x:39,y:91,description:'Expose AI and backend services through Python APIs.'},
  {id:'Python',group:3,x:62,y:62,description:'Primary language for AI, data and backend systems.'},
- {id:'Java',group:3,x:90,y:62,description:'Backend development and microservice engineering.'},
- {id:'C++',group:3,x:76,y:91,description:'Systems programming and performance-oriented development.'}
+ {id:'TypeScript',group:3,x:90,y:62,description:'Typed JavaScript for web application development.'},
+ {id:'C#',group:3,x:76,y:91,description:'Backend and application development with .NET.'}
 ];
 
 export default function SkillsConstellation(){
